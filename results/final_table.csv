@@ -1,0 +1,22 @@
+,llama3.2:3b,qwen2.5:3b,mistral:7b
+Accuracy globale,0.55,0.533,0.617
+IC95 accuracy,"(0.417, 0.683)","(0.417, 0.667)","(0.5, 0.75)"
+Exactitude (50 avec réponse),0.52,0.48,0.6
+Score de faits,0.593,0.567,0.667
+Refus justifiés (10 sans réponse),0.7,0.8,0.7
+Refus injustifiés,0.14,0.22,0.14
+Faithfulness (réponses conservées),0.783,0.87,0.834
+Réponses hallucinées (NLI),0.457,0.35,0.413
+Hallucinations certaines (sans réponse non refusées),0.3,0.2,0.3
+Réponses citées,0.512,0.846,0.977
+Précision des citations,0.508,0.533,0.55
+Rappel des citations,0.298,0.53,0.729
+Citations inventées,0.0,0.0,0.0
+Respect des consignes,0.483,0.633,0.75
+"Recherche (ms, médiane)",22.6,22.6,22.6
+"Génération (s, médiane)",14.3,10.5,37.7
+"Vérification NLI (s, médiane)",3.1,0.8,1.3
+"Total (s, médiane)",17.6,11.9,41.3
+"Total (s, p90)",33.0,20.4,73.1
+Mémoire du LLM (Mo),2800,2063,4849
+Part GPU,0.8,1.0,0.46

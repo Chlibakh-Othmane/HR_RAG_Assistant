@@ -1,0 +1,4 @@
+category,bm25,e5-base,e5-small,minilm-l12
+ambigue,0.417,0.633,0.483,0.25
+multi_passages,0.517,0.75,0.633,0.367
+simple,0.667,0.867,0.9,0.5

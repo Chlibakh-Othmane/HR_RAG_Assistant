@@ -1,0 +1,7 @@
+strategie,overlap,n_chunks,pct_preuves_intactes,redondance,preuves_coupees
+fixed,0,386,89.7,1.0,"Q23, Q26, Q28, Q35, Q41, Q54, Q60"
+fixed,100,429,94.9,1.11,"Q13, Q21, Q41, Q56"
+fixed,200,482,100.0,1.25,
+recursive,0,448,100.0,1.0,
+recursive,100,457,100.0,1.02,
+recursive,200,491,100.0,1.1,

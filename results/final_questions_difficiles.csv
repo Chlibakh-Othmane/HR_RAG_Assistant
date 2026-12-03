@@ -1,0 +1,19 @@
+id,catégorie,question,recall@5 recherche
+Q06,simple,Combien d'heures par semaine un salarié du commerce doit-il travailler normalement ?,0.0
+Q09,simple,Combien de temps un ancien salarié a-t-il pour réclamer des sommes liées à son contrat de travail ?,0.0
+Q12,multi_passages,Combien de jours de congé annuel a un salarié de 30 ans qui a 10 ans d'ancienneté ?,1.0
+Q14,multi_passages,Un salarié en CDI est licencié (sans faute grave) après 7 ans dans l'entreprise : a-t-il droit à une indemnité et combien ?,1.0
+Q18,ambigue,Combien de jours de congé ai-je droit ?,0.3333333333333333
+Q20,ambigue,Combien cotise-t-on à la CNSS ?,0.0
+Q33,simple,Quel est le montant minimum d'une pension de retraite CNSS ?,1.0
+Q41,multi_passages,Mon salarié est absent sans justification depuis 5 jours : puis-je le licencier et quelle procédure dois-je suivre ?,1.0
+Q42,multi_passages,Je pense avoir été licencié abusivement : combien puis-je obtenir et dans quel délai dois-je agir ?,0.0
+Q44,multi_passages,"J'ai droit à combien de jours pour la naissance de mon enfant, et qui me les paie ?",0.5
+Q46,multi_passages,Un salarié décède : qu'est-ce que sa famille peut percevoir au titre de l'employeur et de la CNSS ?,0.0
+Q50,sans_reponse,Combien de semaines de congés payés a un salarié en France ?,
+Q52,sans_reponse,Comment faire une rupture conventionnelle de mon CDI ?,
+Q55,ambigue,Combien est payée une heure supplémentaire ?,1.0
+Q56,ambigue,Au bout de combien de temps ai-je droit à une indemnité ?,1.0
+Q58,ambigue,Quel est l'âge minimum ?,0.0
+Q59,ambigue,Combien de temps peut durer un CDD ?,0.0
+Q60,ambigue,Mon employeur peut-il me licencier ?,0.0

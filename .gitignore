@@ -1,0 +1,20 @@
+# Environnement virtuel (se recrée avec requirements.txt)
+.venv/
+
+# Caches Python et outils
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Index vectoriel : se régénère à partir du corpus (fichiers binaires volumineux)
+vector_db/*
+!vector_db/.gitkeep
+
+# Secrets éventuels
+.env
+
+# Fichiers système / éditeur
+.vscode/
+Thumbs.db
+desktop.ini

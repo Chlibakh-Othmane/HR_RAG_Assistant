@@ -1,0 +1,5 @@
+category,llama3.2:3b,qwen2.5:3b,mistral:7b
+ambigue,0.4,0.1,0.3
+multi_passages,0.3,0.2,0.4
+sans_reponse,0.4,0.8,0.6
+simple,0.8,0.767,0.833

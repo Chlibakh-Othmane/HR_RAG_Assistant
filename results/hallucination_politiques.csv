@@ -1,0 +1,6 @@
+,avant,avant,avant,avant,avant,correction stricte,correction stricte,correction stricte,correction stricte,correction stricte,politique prudente,politique prudente,politique prudente,politique prudente,politique prudente
+,accuracy_globale,exactitude,refus_justifies,refus_injustifies,respect_consignes,accuracy_globale,exactitude,refus_justifies,refus_injustifies,respect_consignes,accuracy_globale,exactitude,refus_justifies,refus_injustifies,respect_consignes
+model,,,,,,,,,,,,,,,
+llama3.2:3b,0.583,0.62,0.4,0.02,0.517,0.467,0.42,0.7,0.14,0.45,0.55,0.52,0.7,0.14,0.483
+qwen2.5:3b,0.567,0.52,0.8,0.14,0.7,0.517,0.46,0.8,0.22,0.6,0.533,0.48,0.8,0.22,0.633
+mistral:7b,0.633,0.64,0.6,0.04,0.817,0.55,0.52,0.7,0.14,0.767,0.617,0.6,0.7,0.14,0.75

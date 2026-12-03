@@ -1,0 +1,4 @@
+strategie,max_car,overlap,n_chunks,car_moyenne,car_mediane,car_p95,car_max,tokens_mediane,tokens_max,pct_tronques_128,pct_tronques_512,pct_preuves_intactes,articles,pct_articles_coupes,articles_par_chunk,pct_chunks_multi_articles,redondance
+fixed,1000,200,482,1076,1000,1427,2578,247,654,99.8,0.8,100.0,589,32.1,2.69,87.9,1.25
+recursive,1000,200,491,944,930,1289,2402,223,603,97.4,0.6,100.0,589,21.2,2.23,80.0,1.1
+structural,1000,200,745,752,738,1232,2435,184,640,75.8,0.4,100.0,589,5.6,0.97,0.0,0.97

@@ -1,0 +1,9 @@
+retriever,metrique,avec en-tête,sans en-tête,écart (sans - avec),p (apparié)
+e5-small,recall@5,0.763,0.757,-0.007,0.9036
+e5-small,MRR,0.689,0.651,-0.039,0.2064
+e5-base,recall@5,0.797,0.767,-0.03,0.2912
+e5-base,MRR,0.701,0.671,-0.03,0.4252
+minilm-l12,recall@5,0.423,0.57,0.147,0.0156
+minilm-l12,MRR,0.331,0.466,0.136,0.002
+bm25,recall@5,0.587,0.6,0.013,0.6608
+bm25,MRR,0.551,0.559,0.008,0.6944

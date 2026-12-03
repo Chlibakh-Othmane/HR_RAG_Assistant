@@ -1,0 +1,4 @@
+model,accuracy_globale,exactitude,score_faits,refus_justifies,refus_injustifies,refus_partiels,reponses_citees,citations_inventees,precision_citations,rappel_citations,respect_consignes,mots_median,temps_median_s,temps_p90_s,tokens_par_s,chargement_s,memoire_modele_mo,part_gpu,ram_ollama_mo
+llama3.2:3b,0.583,0.62,0.693,0.4,0.02,0.05,0.551,0.0,0.488,0.303,0.517,85,14.3,21.5,24.8,6.7,2800,0.8,96
+qwen2.5:3b,0.567,0.52,0.607,0.8,0.14,0.017,0.86,0.0,0.529,0.527,0.7,47,10.5,14.5,41.8,44.1,2063,1.0,128
+mistral:7b,0.633,0.64,0.723,0.6,0.04,0.067,0.979,0.0,0.512,0.681,0.817,60,37.7,69.6,6.2,14.6,4849,0.46,128
