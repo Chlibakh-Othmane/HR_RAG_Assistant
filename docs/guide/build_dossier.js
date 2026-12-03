@@ -120,7 +120,7 @@ C.push(...code([
   "├── results/        métriques (CSV), réponses des LLM, graphiques, synthèse",
   "├── docs/           article, guide de révision, ce dossier",
   "├── tests/          78 tests automatiques (pytest)",
-  "└── README.md, requirements.txt, pytest.ini, .gitignore, .claude/launch.json",
+  "└── README.md, requirements.txt, pytest.ini, .gitignore",
   "Hors projet : D:\\HR_RAG_models\\ (modèles Hugging Face et Ollama)",
 ]));
 
@@ -130,7 +130,6 @@ C.push(...table(["Chemin", "Contenu", "À montrer ?"], [
   ["`requirements.txt`", "Les 212 paquets Python et leurs versions exactes (reproductibilité)", "Si on demande les bibliothèques"],
   ["`pytest.ini`", "Configuration des tests (dossier `tests/`)", "Non"],
   ["`.gitignore`", "Ce que Git ignore : `.venv/`, caches, index vectoriel (régénérable)", "Non"],
-  ["`.claude/launch.json`", "Configuration de lancement du serveur Streamlit (port 8501)", "Non"],
   ["`.venv/`", "Environnement virtuel Python 3.12 (non versionné, se recrée avec `requirements.txt`)", "Non"],
 ], [2.6, 5.4, 1.8]));
 

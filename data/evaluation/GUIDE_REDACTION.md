@@ -1,7 +1,7 @@
 # Guide de rédaction des questions d'évaluation
 
 Tes questions vont dans **`questions_etudiant.jsonl`** (identifiants `E01`, `E02`…).
-Les miennes sont dans `questions.jsonl` (`Q01`…). Le validateur fusionne les deux.
+Le jeu principal est dans `questions.jsonl` (`Q01`…). Le validateur fusionne les deux.
 
 ## Objectif : 15 questions
 

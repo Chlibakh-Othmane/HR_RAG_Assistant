@@ -39,7 +39,7 @@ REQUIRED_FIELDS = ("id", "question", "category", "expected_behavior", "should_re
                    "expected_answer", "sources", "distractors", "notes", "status")
 
 
-AUTHORS = {"Q": "claude", "E": "etudiant"}   # préfixe de l'identifiant -> auteur
+AUTHORS = {"Q": "jeu_principal", "E": "etudiant"}   # préfixe de l'identifiant -> auteur
 ID_RE = re.compile(r"^[QE]\d{2}$")
 
 

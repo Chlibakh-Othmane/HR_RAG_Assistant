@@ -29,7 +29,7 @@ PAGES_JSONL = PROCESSED_DIR / "pages.jsonl"    # sortie de document_loader
 
 # --- Jeu d'évaluation ---
 EVAL_DIR = DATA_DIR / "evaluation"
-EVAL_DATASET = EVAL_DIR / "questions.jsonl"    # questions rédigées par Claude (IDs Q01, Q02...)
+EVAL_DATASET = EVAL_DIR / "questions.jsonl"    # jeu de questions principal (IDs Q01, Q02...)
 EVAL_DATASET_STUDENT = EVAL_DIR / "questions_etudiant.jsonl"  # questions rédigées par l'étudiant (E01...)
 EVAL_FILES = [EVAL_DATASET, EVAL_DATASET_STUDENT]
 
